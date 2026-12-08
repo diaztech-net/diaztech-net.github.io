@@ -6,8 +6,6 @@ cover: "../../assets/images/ppwr-images/ppwr-cover-image.png"
 ---
 
 
-# What is PPWR and How Does It Impact Your Company?
-
 ## TL;DR
 
 - Packaging and Packaging Waste Regulation (PPWR) is a legal framework by the European Union (EU).
