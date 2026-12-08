@@ -1,5 +1,5 @@
 ---
-title: "Diaz Technologies Now Provides Foam Recycling Solutions"
+title: "What is PPWR and How Does It Impact Your Company?"
 author: "Jacob Nulty"
 date: "2026-12-08"
 cover: "../../assets/images/ppwr-images/ppwr-cover-image.png"
