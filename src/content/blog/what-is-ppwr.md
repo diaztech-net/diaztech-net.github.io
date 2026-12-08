@@ -2,7 +2,7 @@
 title: "Diaz Technologies Now Provides Foam Recycling Solutions"
 author: "Jacob Nulty"
 date: "2026-12-08"
-cover: ../../assets/images/ppwr-images/ppwr-cover-image
+cover: "../../assets/images/ppwr-images/ppwr-cover-image"
 ---
 
 
